@@ -33,7 +33,12 @@ The page is static, but it loads `catalog.json` with browser `fetch()`. That
 works on GitHub Pages and from a local HTTP file server. It may not work when
 opened directly as a `file://` URL.
 
-November 11 checkpoint: [the homepage](index.html#updates) and its
+The [December 18 field note](research/eric-without-his-words.pdf),
+[research shelf](research/index.html) and [Ghost Ledger replay](research/ghost-ledger.html)
+follow experiments in the Docker lab. The public site can carry these reports
+while the application source stays in its own workspace.
+
+November 11 checkpoint: [the November section](index.html#november-2026) and its
 [Markdown counterpart](index.md) feature [Same Eric, more bodies](articles/2026-11-11-112412-same-eric-more-bodies.reading.html).
 The illustrated report covers Reachy media and expression, creative image recall,
 Docker deployments and current limits. The container application is not yet a
@@ -117,6 +122,14 @@ filename whose current artifact needs an explicit time.
 - `references.md`: research and project lineage shelf.
 
 ## Updating
+
+For occasional updates from the Docker lab, select the reader-facing files
+from its `docs/research/reader/` folder. Put the chosen editions under
+`docs/research/` here, adapt the relative links and check the return path to
+the homepage. Keep the working catalog, private case index, raw observations
+and application files in the lab. Date each update and link it from both
+homepages. A standalone PDF or interactive page can sit alongside the
+generated article list.
 
 The browser homepage is `index.html`, not `index.md`. Update both when changing
 the project checkpoint, and keep the featured article pointed at the newest

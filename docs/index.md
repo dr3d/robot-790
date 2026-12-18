@@ -11,6 +11,23 @@ a conscious person.
 
 ## Eric since the move to Docker
 
+### Would you recognize Eric without his words?
+
+**December 18, 2026.** In one conversation Eric moved from the browser through
+StackChan, Reachy Mini, S3 Micro, Pocketface and a two-inch display, then back
+to the browser. One switch took two requests. What looked like hesitation
+was a command the browser had discarded. Compare that with the six times Eric
+promised to inspect a lighthouse without asking for a closer view.
+
+[Read the field note (PDF, 2 pages)](research/eric-without-his-words.pdf) ·
+[Explore the research shelf](research/index.html) ·
+[Try the Ghost Ledger experiment](research/ghost-ledger.html)
+
+These field notes follow work in the separate Docker lab. The public source
+here still covers the native Windows version.
+
+### November field update
+
 **November 11, 2026.** Active development lives in a separate Docker workspace.
 The public repository preserves the native Windows / LM Studio installation,
 its earlier articles and its firmware. The Docker application has not yet been
@@ -19,7 +36,7 @@ announcement.
 
 ### Same Eric, more bodies
 
-[Read the new illustrated November field report](articles/2026-11-11-112412-same-eric-more-bodies.reading.html).
+[Read the illustrated November field report](articles/2026-11-11-112412-same-eric-more-bodies.reading.html).
 
 ![Generated story artwork of Eric and a traveler crossing an icy bridge beside a sleeping giant.](media/field-update-20261111/sleeping-giant.jpg)
 
@@ -114,7 +131,8 @@ Articles are listed newest first by their published artifact time.
 - [Face Contract](face_contract.md)
 - [Future Directions](future_directions.md)
 - [Embodied Sensor Head](embodied_sensor_head.md)
-- [Reference Shelf](references.md)
+- [Research Shelf and Field Notes](research/index.html)
+- [Original Reference Shelf](references.md)
 - [Docs Folder Guide](README.md)
 
 ## Source

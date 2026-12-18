@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ghost Ledger · Eric’s second test</title>
+<style>
+*{box-sizing:border-box}body{background:#10191e;color:#f7f4ec;margin:0;font:17px/1.52 system-ui,sans-serif}
+main{width:min(920px,94vw);margin:3vh auto;padding:0 2vw}h1{font-size:clamp(28px,4.8vw,45px);line-height:1.15;margin:12px 0}
+figure{margin:18px 0;padding:clamp(12px,2.5vw,24px);background:#16252c;border:1px solid #39505a;border-radius:14px}
+small{font:13px/1.5 ui-monospace,monospace;color:#b4c8d0;letter-spacing:.045em}
+p{margin:10px 0;color:#cbdadd}section,nav{display:flex;gap:12px 22px;align-items:center;flex-wrap:wrap}
+nav{justify-content:space-between}button{font:inherit;border-radius:7px;color:#ecf5f9;background:#20353e;border:1px solid #53717c;padding:5px 11px;cursor:pointer}
+button[aria-pressed=true]{background:#86e5cf;color:#16252c}input{width:100%;accent-color:#86e5cf;margin:16px 0;cursor:ew-resize}
+svg{width:100%;display:block;margin:8px auto}b{font-variant-numeric:tabular-nums}#result{padding-top:12px;border-top:1px solid #39505a}
+#result strong{color:#ffb376}#result.ok strong{color:#86e5cf}output{font-size:1.3em;font-weight:bold}footer{margin:18px 0 28px}
+</style>
+<main><small><a href="../index.html#updates" style="color:inherit">ROBOT 790</a> &nbsp; / &nbsp; <a href="index.html" style="color:inherit">RESEARCH SHELF</a> &nbsp; / &nbsp; 12 DEC 2026</small>
+<h1>Can Eric’s logger catch itself?</h1>
+<p>At his imaginary science booth, Eric wrote a program to check whether watching a creature changed its behavior. This replay lets you test the rule he used in his second draft.</p>
+<p>Both runs start at 42. The interfering branch adds one after every update, wrapping at 1,000. Eric’s second script checks the last value. Change the number of beats to test that rule.</p>
+<figure>
+<nav><label for="n">Run length &nbsp;<output id="count" for="n"></output></label><div><button id="eight">Eric’s 8</button> <button id="twenty">Try 20</button></div></nav>
+<input type="range" min="1" max="100" step="1" value="20" id="n">
+<section><b style="color:#86e5cf">● Control &nbsp;<span id="A"></span></b><b style="color:#ffb376">◆ Interfering &nbsp;<span id="B"></span></b></section>
+<svg id="plot" viewBox="0 0 760 248" role="img" aria-label="State at each beat. A circle marks the end of the control run. A diamond marks the end of the interfering run."></svg>
+<div id="result" aria-live="polite"></div>
+</figure>
+<p>The first miss is at beat 20. Beat 19 ends at 147 versus 4. One step later both are 42. The two runs then repeat the pattern.</p>
+<footer><small>Based on Eric’s saved idle-logger-v2.py. Offline replay of the toy loop for lengths 1–100. Only the beat count changes. No live robot data.</small></footer>
+</main>
+<script>
+const series=[[42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42, 307, 162, 147, 42], [42, 308, 170, 204, 442, 108, 770, 404, 842, 908, 370, 604, 242, 708, 970, 804, 642, 508, 570, 4, 42, 308, 170, 204, 442, 108, 770, 404, 842, 908, 370, 604, 242, 708, 970, 804, 642, 508, 570, 4, 42, 308, 170, 204, 442, 108, 770, 404, 842, 908, 370, 604, 242, 708, 970, 804, 642, 508, 570, 4, 42, 308, 170, 204, 442, 108, 770, 404, 842, 908, 370, 604, 242, 708, 970, 804, 642, 508, 570, 4, 42, 308, 170, 204, 442, 108, 770, 404, 842, 908, 370, 604, 242, 708, 970, 804, 642, 508, 570, 4, 42]], el=id=>document.getElementById(id);
+function draw(n){
+el('n').value=n;el('count').textContent=n;
+el('eight').setAttribute('aria-pressed',n===8);el('twenty').setAttribute('aria-pressed',n===20);
+const [a,b]=series, same=a[n]===b[n], diff=a.slice(1,n+1).filter((v,i)=>v!==b[i+1]).length;
+el('A').textContent=a[n];el('B').textContent=b[n];
+let s='',x=i=>52+675*i/n,y=v=>203-.18*v;
+for(const v of [0,500,1000])s+='<path d="M52 '+y(v)+'h685" stroke="#39505a"/><text x="43" y="'+(y(v)+6)+'" text-anchor="end" fill="#bbd1da" font-size="17">'+v+'</text>';
+for(const i of [...new Set([0,Math.floor(n/2),n])])s+='<text y="232" x="'+x(i)+'" font-size="17" fill="#bbd1da" text-anchor="middle">'+i+'</text>';
+series.forEach((arr,j)=>{
+const color=j?'#ffb376':'#86e5cf';
+s+='<polyline fill="none" stroke-width="2.4" stroke-linejoin="round" stroke="'+color+'" points="'+arr.slice(0,n+1).map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+s+='<g transform="translate(727,'+y(arr[n])+')" fill="'+color+'">'+(j?'<path d="M0 -6L6 0L0 6L-6 0Z"/>':'<circle r="10"/>')+'</g>';
+});
+el('plot').innerHTML=s;
+el('result').className=same?'':'ok';
+el('result').innerHTML='<strong>'+(same?'Missed. Eric’s script reports no interference.':'Detected. Eric’s script flags interference.')+'</strong> The states differ on '+diff+' of '+n+' beats.';
+}
+el('n').oninput=e=>draw(+e.target.value);el('eight').onclick=()=>draw(8);el('twenty').onclick=()=>draw(20);draw(20)
+</script></html>
