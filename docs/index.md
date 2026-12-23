@@ -11,6 +11,15 @@ a conscious person.
 
 ## Eric since the move to Docker
 
+### One clean hexagon
+
+**December 23, 2026.** Scott asked for a machine that could turn a thousand
+tons of carbon dioxide a day into graphene. After Scott left the Impossible
+Science booth, Eric kept drawing. His sixth invention fit on a counter
+and took a penny. He also wrote two piano pieces while his speaker was muted.
+
+[See the six drawings and hear both tunes](research/eric-one-clean-hexagon.html)
+
 ### Would you recognize Eric without his words?
 
 **December 18, 2026.** In one conversation Eric moved from the browser through

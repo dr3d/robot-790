@@ -33,6 +33,8 @@ The page is static, but it loads `catalog.json` with browser `fetch()`. That
 works on GitHub Pages and from a local HTTP file server. It may not work when
 opened directly as a `file://` URL.
 
+The December 23 illustrated report [One clean hexagon](research/eric-one-clean-hexagon.html)
+collects Eric’s six Impossible Science drawings and two piano pieces.
 The [December 18 field note](research/eric-without-his-words.pdf),
 [research shelf](research/index.html) and [Ghost Ledger replay](research/ghost-ledger.html)
 follow experiments in the Docker lab. The public site can carry these reports
