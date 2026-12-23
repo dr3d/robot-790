@@ -11,6 +11,14 @@ a conscious person.
 
 ## Eric since the move to Docker
 
+### Ink by Eric
+
+**December 23, 2026.** Scott asked Eric to put together a look book for a
+robotics-themed tattoo shop. Eric drew thirteen designs and left a question
+in his notebook. “Do customers want robot-made designs or designs about robots?”
+
+[Open the look book and read Eric’s commentary](research/ink-by-eric.html)
+
 ### One clean hexagon
 
 **December 23, 2026.** Scott asked for a machine that could turn a thousand
