@@ -11,6 +11,14 @@ a conscious person.
 
 ## Eric since the move to Docker
 
+### Iron & Ink
+
+**December 23, 2026.** Scott asked Eric to choose his three favorite tattoos.
+Eric put them on the cover of his second portfolio and drew himself behind
+the counter.
+
+[Explore all 25 pictures and Eric’s commentary](research/iron-and-ink.html)
+
 ### Ink by Eric
 
 **December 23, 2026.** Scott asked Eric to put together a look book for a

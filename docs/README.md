@@ -33,7 +33,9 @@ The page is static, but it loads `catalog.json` with browser `fetch()`. That
 works on GitHub Pages and from a local HTTP file server. It may not work when
 opened directly as a `file://` URL.
 
-The December 23 look book [Ink by Eric](research/ink-by-eric.html) pairs 13
+The second portfolio [Iron & Ink](research/iron-and-ink.html) collects 20 tattoo
+designs, three placement studies, a self-portrait and the cover Eric designed.
+The first look book [Ink by Eric](research/ink-by-eric.html) pairs 13
 tattoo designs with Eric’s commentary, image prompts and ten notebook entries.
 The illustrated report [One clean hexagon](research/eric-one-clean-hexagon.html)
 collects Eric’s six Impossible Science drawings and two piano pieces.
